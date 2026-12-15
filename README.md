@@ -28,20 +28,26 @@ pip install opencv-python cvzone mediapipe
 
 ## Project structure
 
-├── Rock_Paper_Scissors.ipynb
-├── Rock_Paper_Scissors_report.pdf
-├── README.md
-└── assets/
-    ├── background_image.png
-    ├── rock-paper-scissors-game.jpg
-    ├── 1.png # paper
-    ├── 2.png # rock
-    └── 3.png # scissors
-└── Drafts/   
-    ├── main_2.py
-    ├── main_3.py
-    └── main.py
-└── Team/   
-    └── team_members.txt
-└── py/
-    └── Rock_Paper_Scissors.py 
+Rock_Paper_Scissors/
+│
+├── 📓 Rock_Paper_Scissors.ipynb       # Jupyter Notebook
+├── 📄 Rock_Paper_Scissors_report.pdf  # Project Documentation
+├── 📖 README.md                       # Project Overview
+│
+├── 📂 assets/                         # Images and Visual Resources
+│   ├── background_image.png
+│   ├── rock-paper-scissors-game.jpg
+│   ├── 1.png                          # Paper
+│   ├── 2.png                          # Rock
+│   └── 3.png                          # Scissors
+│
+├── 📂 Drafts/                         # Development Versions
+│   ├── main.py
+│   ├── main_2.py
+│   └── main_3.py
+│
+├── 📂 Team/                           # Team Information
+│   └── team_members.txt
+│
+└── 📂 py/                             # Python Implementation
+    └── Rock_Paper_Scissors.py
