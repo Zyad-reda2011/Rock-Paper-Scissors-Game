@@ -10,7 +10,7 @@ A computer vision game where you play Rock-Paper-Scissors against the computer u
 - A random computer move displayed using an image on a custom background.
 - A live scoreboard and a colored result banner showing win, lose, or draw.
 
-## 🎮 How to Play
+## How to Play
 
 1. Run the Python game:
 
@@ -20,13 +20,13 @@ A computer vision game where you play Rock-Paper-Scissors against the computer u
 
 2. Press **S** to start a round.
 3. Show your gesture before the countdown ends:
-   - ✊ **Rock:** Closed fist.
-   - ✌️ **Scissors:** Index and middle fingers up.
-   - ✋ **Paper:** Open hand.
+   - **Rock:** Closed fist.
+   - **Scissors:** Index and middle fingers up.
+   - **Paper:** Open hand.
 4. See the result and updated score.
 5. Press **S** to play another round or **Q** to quit.
 
-## ⚙️ Installation
+## Installation
 
 Make sure Python is installed, then install the required packages:
 
@@ -34,7 +34,7 @@ Make sure Python is installed, then install the required packages:
 pip install opencv-python cvzone mediapipe
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Rock_Paper_Scissors/
