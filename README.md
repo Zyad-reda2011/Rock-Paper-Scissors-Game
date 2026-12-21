@@ -15,7 +15,7 @@ A computer vision game where you play Rock-Paper-Scissors against the computer u
 1. Run the Python game:
 
    ```bash
-   python py/Rock_Paper_Scissors.py
+   python py/main.py
    ```
 
 2. Press **S** to start a round.
@@ -25,6 +25,19 @@ A computer vision game where you play Rock-Paper-Scissors against the computer u
    - **Paper:** Open hand.
 4. See the result and updated score.
 5. Press **S** to play another round or **Q** to quit.
+
+## Extended Version
+
+Run the new version separately; the original `py/main.py` remains unchanged:
+
+```bash
+python py/main_extended.py
+```
+
+- Press **1** for Classic CPU (random opponent), **2** for Hard CPU (counters your most frequent previous move), or **3** for 2-player mode.
+- Press **S** to start a round and **Q** to quit.
+- The extended version adds Lizard and Spock to the original Rock, Paper, Scissors rules.
+- Gesture mapping: Lizard is index+pinky raised; Spock is all four fingers raised with the thumb tucked. In 2-player mode, hold Player 1's hand on the left side of the camera view and Player 2's on the right.
 
 ## Installation
 

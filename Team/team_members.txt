@@ -4,9 +4,9 @@ Step 1 :
     Configurations (Rasha Ahmed)
 Step 2: [Helper Functions]
     2.1 Cropping (Kerollos Adel)
-    2.2 Reading Gestures  (Marwan Mohammed)
-    2.3 Decision on who wins (Youssef Moftah)
-    2.4 Custom put text + Banner Colors (Asser Mohammed)
+    2.2 Reading Gestures  + Read Hands(Marwan Mohammed)
+    2.3 Decision on who wins + hard_cpu_move (Youssef Moftah)
+    2.4 Custom put text + Banner Colors + draw_move_label (Asser Mohammed)
     2.5 Message Box (Menna Waleed)
 Step 3 : [Main Program]
     3.1 Load Everything + 3.2 Start The Camera (Salma Salah)
