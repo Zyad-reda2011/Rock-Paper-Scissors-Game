@@ -1,54 +1,81 @@
-# Rock-Paper-Scissors Game
-
-A computer vision game where you play Rock-Paper-Scissors against the computer using only your hand in front of a webcam. No keyboard moves are needed—your gesture is detected in real time.
-
+# Rock-Paper-Scissors-Lizard-Spock Game
+ 
+A computer vision game played with your hands in front of a webcam. Play against the computer or against a friend. Gestures are detected in real time, and the keyboard is only used to choose a mode, start a round and quit.
+ 
 ## Features
-
-- Real-time hand tracking with **OpenCV** and **cvzone (MediaPipe)**.
-- Gesture recognition for rock, paper, and scissors.
-- A 3-second countdown, with the final move selected by a majority vote across recent frames so that one blurry frame does not ruin a round.
-- A random computer move displayed using an image on a custom background.
-- A live scoreboard and a colored result banner showing win, lose, or draw.
-
-## How to Play
-
-1. Run the Python game:
-
-   ```bash
-   python py/main.py
-   ```
-
-2. Press **S** to start a round.
-3. Show your gesture before the countdown ends:
-   - **Rock:** Closed fist.
-   - **Scissors:** Index and middle fingers up.
-   - **Paper:** Open hand.
-4. See the result and updated score.
-5. Press **S** to play another round or **Q** to quit.
-
-## Extended Version
-
-Run the new version separately; the original `py/main.py` remains unchanged:
-
-```bash
-python py/main_extended.py
-```
-
-- Press **1** for Classic CPU (random opponent), **2** for Hard CPU (counters your most frequent previous move), or **3** for 2-player mode.
-- Press **S** to start a round and **Q** to quit.
-- The extended version adds Lizard and Spock to the original Rock, Paper, Scissors rules.
-- Gesture mapping: Lizard is index+pinky raised; Spock is all four fingers raised with the thumb tucked. In 2-player mode, hold Player 1's hand on the left side of the camera view and Player 2's on the right.
-
+ 
+- Real-time tracking of up to two hands with **OpenCV** and **cvzone (MediaPipe)**.
+- Five moves: Rock, Paper, Scissors, Lizard and Spock.
+- Three game modes: Classic CPU, Hard CPU and 2 Players.
+- A 3-second countdown, with each move chosen by a majority vote over the last 10 frames so that one blurry frame does not ruin a round.
+- The opponent's move shown as an image on a custom background, with a text label for both sides.
+- A live scoreboard and a colored result banner.
+ 
 ## Installation
-
-Make sure Python is installed, then install the required packages:
-
+ 
+Make sure Python 3 is installed, then install the required packages:
+ 
 ```bash
 pip install opencv-python cvzone mediapipe
 ```
-
+ 
+## How to Play
+ 
+1. Run the game from the project root, so that the `assets/` folder can be found:
+ 
+   ```bash
+   python py/main.py
+   ```
+ 
+2. Choose a mode (Classic CPU is the default).
+3. Press **S** to start a round.
+4. Show your gesture and hold it until the countdown ends.
+5. See the result, then press **S** to play again or **Q** to quit.
+ 
+## Controls
+ 
+| Key | Action |
+| --- | --- |
+| **1** | Classic CPU: the computer picks a random move |
+| **2** | Hard CPU: the computer counters your most frequent move so far |
+| **3** | 2 Players |
+| **S** | Start a round |
+| **Q** | Quit |
+ 
+Mode keys and **S** are ignored during the countdown. Scores are kept when you switch modes.
+ 
+## Gestures
+ 
+Show your palm to the camera.
+ 
+| Move | Gesture |
+| --- | --- |
+| **Rock** | Closed fist |
+| **Paper** | Open hand, all five fingers raised |
+| **Scissors** | Index and middle fingers raised |
+| **Lizard** | Index and pinky fingers raised |
+| **Spock** | Four fingers raised, thumb tucked in |
+ 
+For Rock, Scissors and Lizard, the thumb may be up or down.
+ 
+## Rules
+ 
+| Move | Beats |
+| --- | --- |
+| Rock | Scissors, Lizard |
+| Paper | Rock, Spock |
+| Scissors | Paper, Lizard |
+| Lizard | Paper, Spock |
+| Spock | Rock, Scissors |
+ 
+The same move on both sides is a draw.
+ 
+## 2-Player Mode
+ 
+Both players use the same camera. **Player 1** keeps one hand in the left half of the camera view and **Player 2** keeps one hand in the right half.
+ 
 ## Project Structure
-
+ 
 ```text
 Rock_Paper_Scissors/
 │
@@ -59,9 +86,11 @@ Rock_Paper_Scissors/
 ├── assets/                          # Images and visual resources
 │   ├── background_image.png
 │   ├── rock-paper-scissors-game.jpg
-│   ├── 1.png                         # Paper
-│   ├── 2.png                         # Rock
-│   └── 3.png                         # Scissors
+│   ├── 1.png                        # Paper
+│   ├── 2.png                        # Rock
+│   ├── 3.png                        # Scissors
+│   ├── 5.png                        # Lizard
+│   └── 6.png                        # Spock
 │
 ├── Drafts/                          # Development versions
 │   ├── main.py
@@ -72,5 +101,6 @@ Rock_Paper_Scissors/
 │   └── team_members.txt
 │
 └── py/                              # Python game implementation
-    └── Rock_Paper_Scissors.py
+    └── main.py
 ```
+ 
